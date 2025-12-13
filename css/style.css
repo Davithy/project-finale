@@ -151,11 +151,12 @@ QUIZ TITLE
     padding-bottom: 25vh;
 }
 
-body {
-    background-color: rgb(86, 144, 231);
+.quiz-bg {
+    background: #020024;
     font-family: "Fira Sans", sans-serif;
     font-weight: 400;
     color: white;
+    transition: background 2s ease;
 }
 
 .site-title {
@@ -179,7 +180,9 @@ QUIZ QUESTIONS
     text-align: center;
     opacity: 0;
     translate: -50%;
-    transition: 600ms ease;
+    transition:
+        opacity 3s ease,
+        translate 3s ease;
 }
 
 .question p {
@@ -197,13 +200,6 @@ QUIZ QUESTIONS
 /* =========================================
 QUIZ ANSWERS
 ========================================= */
-
-.selector-grid {
-    display: grid;
-    grid-template-columns: repeat(6, 1fr);
-    gap: 1rem;
-    margin: 2rem 0;
-}
 
 .option {
     border: 3px solid transparent;
@@ -224,32 +220,6 @@ QUIZ ANSWERS
     background: rgba(37, 99, 235, 0.2);
 }
 
-.option img {
-    width: 100%;
-    height: auto;
-    display: block;
-    pointer-events: none;
-}
-
-#send-selection {
-    border: none;
-    border-radius: 999px;
-    padding: 0.65rem 1.6rem;
-    font-size: 0.95rem;
-    font-weight: 600;
-    cursor: pointer;
-    background: #111;
-    color: rgb(255, 255, 255);
-    margin-top: 1rem;
-    transition: background 0.2s ease;
-}
-
-#send-selection:hover {
-    background: #333;
-}
-
-#selected {
-    margin-top: 1rem;
-    font-size: 0.9rem;
-    color: #000000;
+canvas {
+    background:white;
 }
