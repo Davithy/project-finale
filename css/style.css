@@ -201,23 +201,34 @@ QUIZ QUESTIONS
 QUIZ ANSWERS
 ========================================= */
 
-.option {
+.container {
     border: 3px solid transparent;
     border-radius: 0.5rem;
-    padding: 0.5rem;
+    padding: 1.5rem;
+    width: auto;
+    max-width: 50%;
     background: rgba(255, 255, 255, 0.1);
     cursor: pointer;
     transition: all 0.2s ease;
 }
 
-.option:hover {
+br {
+    margin-bottom: 2em;
+}
+
+.container input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.container:hover {
     background: rgba(255, 255, 255, 0.2);
     transform: scale(1.05);
 }
 
-.option.selected {
-    border-color: #2563eb;
-    background: rgba(37, 99, 235, 0.2);
+.container:has(input:checked) {
+    background: rgba(255, 255, 255, 0.5);
 }
 
 canvas {

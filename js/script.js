@@ -76,433 +76,369 @@ function weightedAnswer(question, answer) {
 // HAIR | EYES | EYEBROWS ////////////////////////////////////////
     if (question === "q1") {
         if (answer === "option1") {
-            votes.hair[4] += 5;
-            votes.hair[6] += 3;
-            votes.hair[3] += 1;
-            votes.eyebrows[2] += 5;
-            votes.eyebrows[6] += 3;
-            votes.eyebrows[3] += 1;
-            votes.eyes[12] += 5;
-            votes.eyes[13] += 3;
-            votes.eyes[5] += 1;
-        } else if (answer === "option2") {
-            votes.hair[7] += 5;
-            votes.hair[8] += 3;
-            votes.hair[11] += 1;
+            votes.hair[3] += 5;
+            votes.hair[5] += 3;
+            votes.hair[2] += 1;
             votes.eyebrows[1] += 5;
+            votes.eyebrows[5] += 3;
+            votes.eyebrows[2] += 1;
+            votes.eyes[11] += 5;
+            votes.eyes[12] += 3;
+            votes.eyes[4] += 1;
+        } else if (answer === "option2") {
+            votes.hair[6] += 5;
+            votes.hair[7] += 3;
+            votes.hair[10] += 1;
+            votes.eyebrows[0] += 5;
+            votes.eyebrows[3] += 3;
+            votes.eyebrows[7] += 1;
+            votes.eyes[5] += 5;
+            votes.eyes[6] += 3;
+            votes.eyes[1] += 1;
+        } else if (answer === "option3") {
+            votes.hair[4] += 5;
+            votes.hair[1] += 3;
+            votes.hair[8] += 1;
+            votes.eyebrows[6] += 5;
             votes.eyebrows[4] += 3;
             votes.eyebrows[8] += 1;
-            votes.eyes[6] += 5;
-            votes.eyes[7] += 3;
-            votes.eyes[2] += 1;
-        } else if (answer === "option3") {
-            votes.hair[5] += 5;
-            votes.hair[2] += 3;
-            votes.hair[9] += 1;
-            votes.eyebrows[7] += 5;
-            votes.eyebrows[5] += 3;
-            votes.eyebrows[9] += 1;
-            votes.eyes[1] += 5;
-            votes.eyes[2] += 3;
-            votes.eyes[10] += 1;
+            votes.eyes[0] += 5;
+            votes.eyes[1] += 3;
+            votes.eyes[9] += 1;
         } else {
-            votes.hair[1] += 5;
-            votes.hair[4] += 3;
-            votes.hair[10] += 1;
-            votes.eyebrows[5] += 5;
-            votes.eyebrows[9] += 3;
-            votes.eyebrows[7] += 1;
-            votes.eyes[8] += 5;
-            votes.eyes[9] += 3;
-            votes.eyes[11] += 1;
+            votes.hair[0] += 5;
+            votes.hair[3] += 3;
+            votes.hair[9] += 1;
+            votes.eyebrows[4] += 5;
+            votes.eyebrows[8] += 3;
+            votes.eyebrows[6] += 1;
+            votes.eyes[7] += 5;
+            votes.eyes[8] += 3;
+            votes.eyes[10] += 1;
         }
     } else if (question === "q2") {
         if (answer === "option1") {
-            votes.hair[1] += 5;
-            votes.hair[4] += 3;
-            votes.hair[8] += 1;
-            votes.eyebrows[2] += 5;
-            votes.eyebrows[6] += 3;
-            votes.eyebrows[3] += 1;
-            votes.eyes[12] += 5;
-            votes.eyes[13] += 3;
-            votes.eyes[5] += 1;
+            votes.hair[0] += 5;
+            votes.hair[3] += 3;
+            votes.hair[7] += 1;
+            votes.eyebrows[1] += 5;
+            votes.eyebrows[8] += 3;
+            votes.eyebrows[0] += 1;
+            votes.eyes[2] += 5;
+            votes.eyes[0] += 3;
+            votes.eyes[10] += 1;
         } else if (answer === "option2") {
-            votes.hair[5] += 5;
-            votes.hair[5] += 3;
-            votes.hair[5] += 1;
-            votes.eyebrows[2] += 5;
-            votes.eyebrows[6] += 3;
+            votes.hair[3] += 5;
+            votes.hair[9] += 3;
+            votes.hair[10] += 1;
+            votes.eyebrows[6] += 5;
+            votes.eyebrows[7] += 3;
             votes.eyebrows[3] += 1;
-            votes.eyes[12] += 5;
-            votes.eyes[13] += 3;
-            votes.eyes[5] += 1;
+            votes.eyes[9] += 5;
+            votes.eyes[7] += 3;
+            votes.eyes[6] += 1;
         } else if (answer === "option3") {
-            votes.hair[5] += 5;
-            votes.hair[5] += 3;
-            votes.hair[5] += 1;
+            votes.hair[6] += 5;
+            votes.hair[3] += 3;
+            votes.hair[4] += 1;
             votes.eyebrows[2] += 5;
-            votes.eyebrows[6] += 3;
-            votes.eyebrows[3] += 1;
-            votes.eyes[12] += 5;
-            votes.eyes[13] += 3;
-            votes.eyes[5] += 1;
+            votes.eyebrows[0] += 3;
+            votes.eyebrows[8] += 1;
+            votes.eyes[3] += 5;
+            votes.eyes[4] += 3;
+            votes.eyes[1] += 1;
         } else {
-            votes.hair[5] += 5;
-            votes.hair[5] += 3;
-            votes.hair[5] += 1;
-            votes.eyebrows[2] += 5;
-            votes.eyebrows[6] += 3;
-            votes.eyebrows[3] += 1;
-            votes.eyes[12] += 5;
-            votes.eyes[13] += 3;
-            votes.eyes[5] += 1;
+            votes.hair[2] += 5;
+            votes.hair[8] += 3;
+            votes.hair[3] += 1;
+            votes.eyebrows[6] += 5;
+            votes.eyebrows[4] += 3;
+            votes.eyebrows[0] += 1;
+            votes.eyes[0] += 5;
+            votes.eyes[11] += 3;
+            votes.eyes[7] += 1;
         }
     } else if (question === "q3") {
         if (answer === "option1") {
-            votes.hair[5] += 5;
-            votes.hair[5] += 3;
-            votes.hair[5] += 1;
-            votes.eyebrows[2] += 5;
-            votes.eyebrows[6] += 3;
-            votes.eyebrows[3] += 1;
-            votes.eyes[12] += 5;
-            votes.eyes[13] += 3;
-            votes.eyes[5] += 1;
+            votes.hair[0] += 5;
+            votes.hair[7] += 3;
+            votes.hair[4] += 1;
+            votes.eyebrows[7] += 5;
+            votes.eyebrows[8] += 3;
+            votes.eyebrows[0] += 1;
+            votes.eyes[0] += 5;
+            votes.eyes[9] += 3;
+            votes.eyes[10] += 1;
         } else if (answer === "option2") {
-            votes.hair[5] += 5;
-            votes.hair[5] += 3;
+            votes.hair[3] += 5;
+            votes.hair[6] += 3;
             votes.hair[5] += 1;
-            votes.eyebrows[2] += 5;
-            votes.eyebrows[6] += 3;
-            votes.eyebrows[3] += 1;
+            votes.eyebrows[7] += 5;
+            votes.eyebrows[3] += 3;
+            votes.eyebrows[1] += 1;
             votes.eyes[12] += 5;
-            votes.eyes[13] += 3;
-            votes.eyes[5] += 1;
+            votes.eyes[4] += 3;
+            votes.eyes[11] += 1;
         } else if (answer === "option3") {
-            votes.hair[5] += 5;
-            votes.hair[5] += 3;
-            votes.hair[5] += 1;
-            votes.eyebrows[2] += 5;
-            votes.eyebrows[6] += 3;
-            votes.eyebrows[3] += 1;
-            votes.eyes[12] += 5;
-            votes.eyes[13] += 3;
-            votes.eyes[5] += 1;
+            votes.hair[10] += 5;
+            votes.hair[1] += 3;
+            votes.hair[8] += 1;
+            votes.eyebrows[5] += 5;
+            votes.eyebrows[4] += 3;
+            votes.eyebrows[2] += 1;
+            votes.eyes[9] += 5;
+            votes.eyes[6] += 3;
+            votes.eyes[3] += 1;
         } else {
-            votes.hair[5] += 5;
-            votes.hair[5] += 3;
-            votes.hair[5] += 1;
-            votes.eyebrows[2] += 5;
-            votes.eyebrows[6] += 3;
-            votes.eyebrows[3] += 1;
-            votes.eyes[12] += 5;
-            votes.eyes[13] += 3;
-            votes.eyes[5] += 1;
+            votes.hair[4] += 5;
+            votes.hair[9] += 3;
+            votes.hair[3] += 1;
+            votes.eyebrows[8] += 5;
+            votes.eyebrows[5] += 3;
+            votes.eyebrows[0] += 1;
+            votes.eyes[0] += 5;
+            votes.eyes[2] += 3;
+            votes.eyes[9] += 1;
         }
 
 // NOSE | MOUTH | ACCESSORIES //////////////////////////////////
 
     } else if (question === "q4") {
         if (answer === "option1") {
-            votes.nose[5] += 5;
-            votes.nose[5] += 3;
-            votes.nose[5] += 1;
-            votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.nose[1] += 5;
+            votes.nose[0] += 3;
+            votes.nose[7] += 1;
+            votes.mouth[9] += 5;
+            votes.mouth[1] += 3;
+            votes.mouth[4] += 1;
+            votes.accessory[1] += 5;
+            votes.accessory[2] += 3;
+            votes.accessory[3] += 1;
         } else if (answer === "option2") {
             votes.nose[5] += 5;
-            votes.nose[5] += 3;
-            votes.nose[5] += 1;
-            votes.mouth[2] += 5;
+            votes.nose[4] += 3;
+            votes.nose[8] += 1;
+            votes.mouth[8] += 5;
             votes.mouth[6] += 3;
             votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.accessory[2] += 5;
+            votes.accessory[0] += 3;
+            votes.accessory[3] += 1;
         } else if (answer === "option3") {
-            votes.nose[5] += 5;
-            votes.nose[5] += 3;
-            votes.nose[5] += 1;
-            votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.nose[2] += 5;
+            votes.nose[3] += 3;
+            votes.nose[9] += 1;
+            votes.mouth[5] += 5;
+            votes.mouth[8] += 3;
+            votes.mouth[2] += 1;
+            votes.accessory[1] += 5;
+            votes.accessory[2] += 3;
+            votes.accessory[0] += 1;
         } else {
-            votes.nose[5] += 5;
-            votes.nose[5] += 3;
-            votes.nose[5] += 1;
+            votes.nose[10] += 5;
+            votes.nose[3] += 3;
+            votes.nose[2] += 1;
             votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.mouth[1] += 3;
+            votes.mouth[0] += 1;
+            votes.accessory[1] += 5;
+            votes.accessory[2] += 3;
+            votes.accessory[3] += 1;
         }
     } else if (question === "q5") {
         if (answer === "option1") {
-            votes.nose[5] += 5;
-            votes.nose[5] += 3;
-            votes.nose[5] += 1;
-            votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.nose[3] += 5;
+            votes.nose[9] += 3;
+            votes.nose[2] += 1;
+            votes.mouth[1] += 5;
+            votes.mouth[0] += 3;
+            votes.mouth[4] += 1;
+            votes.accessory[1] += 5;
+            votes.accessory[0] += 3;
+            votes.accessory[3] += 1;
         } else if (answer === "option2") {
-            votes.nose[5] += 5;
-            votes.nose[5] += 3;
-            votes.nose[5] += 1;
-            votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.nose[10] += 5;
+            votes.nose[0] += 3;
+            votes.nose[7] += 1;
+            votes.mouth[5] += 5;
+            votes.mouth[8] += 3;
+            votes.mouth[9] += 1;
+            votes.accessory[0] += 5;
+            votes.accessory[2] += 3;
+            votes.accessory[1] += 1;
         } else if (answer === "option3") {
-            votes.nose[5] += 5;
-            votes.nose[5] += 3;
-            votes.nose[5] += 1;
-            votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
+            votes.nose[6] += 5;
+            votes.nose[8] += 3;
+            votes.nose[1] += 1;
+            votes.mouth[6] += 5;
+            votes.mouth[8] += 3;
             votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.accessory[0] += 5;
+            votes.accessory[2] += 3;
+            votes.accessory[1] += 1;
         } else {
             votes.nose[5] += 5;
-            votes.nose[5] += 3;
-            votes.nose[5] += 1;
-            votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.nose[11] += 3;
+            votes.nose[1] += 1;
+            votes.mouth[0] += 5;
+            votes.mouth[1] += 3;
+            votes.mouth[7] += 1;
+            votes.accessory[0] += 5;
+            votes.accessory[1] += 3;
+            votes.accessory[2] += 1;
         }
     } else if (question === "q6") {
         if (answer === "option1") {
-            votes.nose[5] += 5;
-            votes.nose[5] += 3;
-            votes.nose[5] += 1;
-            votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.nose[7] += 5;
+            votes.nose[9] += 3;
+            votes.nose[1] += 1;
+            votes.mouth[4] += 5;
+            votes.mouth[2] += 3;
+            votes.mouth[6] += 1;
+            votes.accessory[0] += 5;
+            votes.accessory[2] += 3;
+            votes.accessory[3] += 1;
         } else if (answer === "option2") {
-            votes.nose[5] += 5;
-            votes.nose[5] += 3;
-            votes.nose[5] += 1;
+            votes.nose[4] += 5;
+            votes.nose[2] += 3;
+            votes.nose[10] += 1;
             votes.mouth[2] += 5;
             votes.mouth[6] += 3;
             votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.accessory[3] += 5;
+            votes.accessory[0] += 3;
+            votes.accessory[1] += 1;
         } else if (answer === "option3") {
-            votes.nose[5] += 5;
-            votes.nose[5] += 3;
-            votes.nose[5] += 1;
+            votes.nose[1] += 5;
+            votes.nose[3] += 3;
+            votes.nose[8] += 1;
             votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.mouth[1] += 3;
+            votes.mouth[0] += 1;
+            votes.accessory[0] += 5;
+            votes.accessory[1] += 3;
+            votes.accessory[2] += 1;
         } else {
-            votes.nose[5] += 5;
-            votes.nose[5] += 3;
-            votes.nose[5] += 1;
-            votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.nose[4] += 5;
+            votes.nose[8] += 3;
+            votes.nose[7] += 1;
+            votes.mouth[9] += 5;
+            votes.mouth[8] += 3;
+            votes.mouth[4] += 1;
+            votes.accessory[2] += 5;
+            votes.accessory[1] += 3;
+            votes.accessory[0] += 1;
         }
 
 // OUTFIT | FINAL CHANGES ////////////////////////////////
 
     } else if (question === "q7") {
         if (answer === "option1") {
-            votes.outfit[5] += 5;
-            votes.outfit[5] += 3;
-            votes.outfit[5] += 1;
-            votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.outfit[2] += 5;
+            votes.mouth[8] += 5;
+            votes.nose[2] += 3;
+            votes.hair[1] += 5;
+            votes.hair[7] += 3;
+            votes.accessory[0] += 5;
         } else if (answer === "option2") {
-            votes.outfit[5] += 5;
-            votes.outfit[5] += 3;
-            votes.outfit[5] += 1;
-            votes.mouth[2] += 5;
+            votes.outfit[1] += 5;
+            votes.eyebrows[1] += 5;
             votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.hair[10] += 5;
+            votes.hair[7] += 3;
+            votes.eyes[6] += 1;
         } else if (answer === "option3") {
-            votes.outfit[5] += 5;
-            votes.outfit[5] += 3;
-            votes.outfit[5] += 1;
+            votes.outfit[4] += 5;
+            votes.eyebrows[4] += 5;
+            votes.accessory[1] += 3;
             votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
             votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.nose[3] += 3;
+            votes.mouth[5] += 1;
         } else {
-            votes.outfit[5] += 5;
-            votes.outfit[5] += 3;
-            votes.outfit[5] += 1;
-            votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.outfit[3] += 5;
+            votes.mouth[0] += 5;
+            votes.hair[6] += 5;
+            votes.hair[5] += 3;
+            votes.nose[3] += 1;
         }
     } else if (question === "q8") {
         if (answer === "option1") {
-            votes.outfit[5] += 5;
-            votes.outfit[5] += 3;
-            votes.outfit[5] += 1;
-            votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.outfit[0] += 5;
+            votes.mouth[3] += 5;
+            votes.eyebrows[7] += 5;
+            votes.eyebrows[6] += 3;
+            votes.eyes[1] += 1;
         } else if (answer === "option2") {
-            votes.outfit[5] += 5;
-            votes.outfit[5] += 3;
-            votes.outfit[5] += 1;
-            votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.outfit[1] += 5;
+            votes.eyes[0] += 5;
+            votes.mouth[4] += 3;
+            votes.nose[3] += 3;
+            votes.accessory[0] += 1;
         } else if (answer === "option3") {
-            votes.outfit[5] += 5;
-            votes.outfit[5] += 3;
-            votes.outfit[5] += 1;
-            votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.outfit[0] += 5;
+            votes.mouth[8] += 5;
+            votes.nose[1] += 5;
+            votes.accessory[0] += 3;
+            votes.eyebrows[8] += 1;
         } else {
-            votes.outfit[5] += 5;
-            votes.outfit[5] += 3;
-            votes.outfit[5] += 1;
-            votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.outfit[3] += 5;
+            votes.eyes[8] += 5;
+            votes.eyes[11] += 3;
+            votes.nose[6] += 1;
         }
     } else if (question === "q9") {
         if (answer === "option1") {
-            votes.outfit[5] += 5;
-            votes.outfit[5] += 3;
-            votes.outfit[5] += 1;
-            votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.outfit[4] += 5;
+            votes.eyes[12] += 5;
+            votes.mouth[1] += 3;
+            votes.hair[5] += 5;
         } else if (answer === "option2") {
-            votes.outfit[5] += 5;
-            votes.outfit[5] += 3;
-            votes.outfit[5] += 1;
-            votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.outfit[3] += 5;
+            votes.mouth[6] += 5;
+            votes.hair[7] += 1;
+            votes.accessory[1] += 5;
+            votes.eyes[2] += 3;
         } else if (answer === "option3") {
-            votes.outfit[5] += 5;
-            votes.outfit[5] += 3;
-            votes.outfit[5] += 1;
-            votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.outfit[1] += 5;
+            votes.mouth[4] += 5;
+            votes.mouth[0] += 3;
+            votes.accessory[1] += 3;
         } else {
-            votes.outfit[5] += 5;
-            votes.outfit[5] += 3;
-            votes.outfit[5] += 1;
-            votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.outfit[0] += 5;
+            votes.hair[0] += 5;
+            votes.hair[3] += 3;
+            votes.mouth[9] += 5;
+            votes.nose[7] += 5;
         }
     } else if (question === "q10") {
         if (answer === "option1") {
-            votes.outfit[5] += 5;
-            votes.outfit[5] += 3;
-            votes.outfit[5] += 1;
-            votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.outfit[1] += 5;
+            votes.eyes[12] += 5;
+            votes.mouth[5] += 5;
+            votes.hair[5] += 1;
+            votes.accessory[0] += 1;
         } else if (answer === "option2") {
-            votes.outfit[5] += 5;
-            votes.outfit[5] += 3;
-            votes.outfit[5] += 1;
-            votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.outfit[4] += 5;
+            votes.mouth[4] += 5;
+            votes.hair[2] += 5;
+            votes.eyebrows[7] += 3;
+            votes.eyebrows[3] += 3;
         } else if (answer === "option3") {
-            votes.outfit[5] += 5;
-            votes.outfit[5] += 3;
-            votes.outfit[5] += 1;
-            votes.mouth[2] += 5;
-            votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.outfit[0] += 5;
+            votes.hair[9] += 5;
+            votes.mouth[2] += 3;
+            votes.eyes[3] += 5;
+            votes.accessory[1] += 5;
+            votes.eyebrows[8] += 3;
         } else {
-            votes.outfit[5] += 5;
-            votes.outfit[5] += 3;
-            votes.outfit[5] += 1;
-            votes.mouth[2] += 5;
+            votes.outfit[2] += 5;
+            votes.hair[4] += 5;
             votes.mouth[6] += 3;
-            votes.mouth[3] += 1;
-            votes.accessory[12] += 5;
-            votes.accessory[13] += 3;
-            votes.accessory[5] += 1;
+            votes.nose[3] += 5;
+            votes.accessory[0] += 1;
         }
     }
-
-    drawCharacter();
 }
 
 function getMaxIndex(arr) {
@@ -550,4 +486,9 @@ function drawImages(context, filepaths, index) {
         drawImages(context, filepaths, index + 1);
     };
     img.src = filepath;
+    console.log(filepaths);
 }
+
+canvas.addEventListener('click', () => {
+    drawCharacter();
+});
